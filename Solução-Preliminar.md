@@ -8,6 +8,13 @@ Estas divisões serão dispostas de uma das seguintes formas:
 Mapa mental para representar as divisões que imaginamos serem as melhores possíveis para posteriormente usarmos como escopo das divisões do nosso sistema.  
 Índice lateral que ajudará na localização no conteúdo geral do PPC, que estará disposto em uma única página ou páginas diferentes, que serão atualizadas sem carregamento.
 
+* Progresso de desenvolvimento do estudante (representado por uma animação) através dos períodos do curso, com as disciplinas que estão em cada semestre, bem como um resumo do semestre.
+
+Estrutura da Aplicação WEB (divisão por área geral)
+* Saber o que é o curso (o que é engenharia de software)
+* Abordagem do curso (áreas abordadas pelo curso)
+* Pré requisitos
+
 ***
 
 ## Infraestrutura
