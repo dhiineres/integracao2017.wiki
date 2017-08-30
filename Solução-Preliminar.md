@@ -1,4 +1,9 @@
+# Proposta de Solução  
 ## Estratégia  
+  A ideia é dividir o conteúdo do PPC em subseções, para facilitar a visualização do conteúdo, tanto pelos estudantes do curso quanto por pessoas que queiram conhecer o curso mais profundamente. As formas de divisões às quais chegamos são as seguintes:
+* Por semestre;
+* Por área geral de conhecimento.
+
 
 ***
 
