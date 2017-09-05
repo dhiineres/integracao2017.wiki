@@ -19,9 +19,11 @@ Estrutura da Aplicação WEB (divisão por área geral)
 
 ## Infraestrutura
 ### Ferramentas
-O projeto será desenvolvido com o uso da ferramenta Visual Studio.  
+O projeto será desenvolvido com o uso da ferramenta Visual Studio Code.  
 Os componente criados com aplicação direta na presença web deverão ser arquivados no diretório [master/docs](https://github.com/dhiineres/integracao2017/tree/master/docs).
-### Bibliotecas  
+### Bibliotecas
+* Bootstrap
+* AJAX
 
 
 
