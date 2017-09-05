@@ -24,6 +24,7 @@ Os componente criados com aplicação direta na presença web deverão ser arqui
 ### Bibliotecas
 * Bootstrap
 * AJAX
+* Poppers.js
 
 
 
