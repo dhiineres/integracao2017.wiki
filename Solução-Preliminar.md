@@ -2,18 +2,19 @@
 ## Estratégia  
   A ideia é dividir o conteúdo do PPC em subseções, para facilitar a visualização do conteúdo, tanto pelos estudantes do curso quanto por pessoas que queiram conhecer o curso mais profundamente. As formas de divisões às quais chegamos são as seguintes:
 * Por semestre;
-* Por área geral de conhecimento.  
+* Por área geral de conhecimento. -> Ementa
+* O semestre será apresentado através da animação do chimpanzé com um resumo e características. Carousel e um menu de bolinhas em baixo.
+* A ementa de cada disciplina será apresentada de forma textual abaixo do semestre. 
   
 Estas divisões serão dispostas de uma das seguintes formas:  
 Mapa mental para representar as divisões que imaginamos serem as melhores possíveis para posteriormente usarmos como escopo das divisões do nosso sistema.  
 Índice lateral que ajudará na localização no conteúdo geral do PPC, que estará disposto em uma única página ou páginas diferentes, que serão atualizadas sem carregamento.
 
-* Progresso de desenvolvimento do estudante (representado por uma animação) através dos períodos do curso, com as disciplinas que estão em cada semestre, bem como um resumo do semestre.
-
 Estrutura da Aplicação WEB (divisão por área geral)
-* Saber o que é o curso (o que é engenharia de software)
-* Abordagem do curso (áreas abordadas pelo curso)
-* Pré requisitos
+* Saber o que é o curso (o que é engenharia de software) -> Index
+* Abordagem do curso (áreas abordadas pelo curso) -> Disciplinas
+* Pré requisitos 
+* Egresso
 
 ***
 
@@ -24,8 +25,18 @@ Os componente criados com aplicação direta na presença web deverão ser arqui
 ### Bibliotecas
 * Bootstrap
 * AJAX
-* Poppers.js
+* [Popper.js](https://popper.js.org)
 
-
+***
+### Pagina
+[Conceito](https://githubuniverse.com/experience/)
+#### Index
+Apresentação, Contexto, Objetivos
+#### Egresso
+Lorem ipsun
+#### Disciplinas
+Lorem ipsun
+#### Rodapé
+Requisitos legais e normativos
 
 
