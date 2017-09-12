@@ -17,11 +17,4 @@ Rodrigo e Julien - Desenvolvimento e User Experience
 ### Cronograma:  
 * O cronograma do projeto condiz com as atividades semanais propostas pelo [Plano da Disciplina](https://docs.google.com/document/d/14AdWF9sBbCWWimYUTnYmrzoMrAKUrWdrY7eK1tNx54Y/edit) e serão adaptados de acordo com o processo modelado no tópico acima descrito.
 
-***
-## Documento de Gerencia de Configuração:
-* Acrônimos e Abreviações:    
-* Porrifólio de Documentos:  
-* Esquema de Nomenclatura de Arquivos:  
-* Estrutura de Pastas:  
-
 
