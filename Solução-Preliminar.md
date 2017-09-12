@@ -28,15 +28,17 @@ Os componente criados com aplicação direta na presença web deverão ser arqui
 * [Popper.js](https://popper.js.org)
 
 ***
-### Pagina
+### Conceito da Pagina
 [Conceito](https://githubuniverse.com/experience/)
 #### Index
 Apresentação, Contexto, Objetivos
+> PPC Pages 1-14
 #### Egresso
-Lorem ipsun
+Expectativas, Princípios
+> PPC Pages 15-22
 #### Disciplinas
-Lorem ipsun
+Estrutura curricular, Disciplinas ordenadas por período e baseado na ementa
+> PPC 36-118
 #### Rodapé
 Requisitos legais e normativos
-
-
+> PPC 23-35
