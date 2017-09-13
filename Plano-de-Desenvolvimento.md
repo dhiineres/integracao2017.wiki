@@ -1,9 +1,9 @@
 ## Plano de Desenvolvimento do Projeto   
 ### Papeis e Responsabilidades: 
-Rhenan - Gerencia de Configuração  
-Dhiogo - Teste  
-Rafael - Modelagem  
-Rodrigo e Julien - Desenvolvimento e User Experience  
+**Rhenan** - Gerencia de Configuração  
+**Dhiogo** - Teste  
+**Rafael** - Modelagem  
+**Rodrigo** e **Julien** - Desenvolvimento e User Experience  
 
 ### Ferramentas Adotadas:   
 * GitHub
