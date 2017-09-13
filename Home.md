@@ -6,9 +6,10 @@ Projeto específico para o trabalho da disciplina Integração I - UFG
 [Link do projeto](https://dhiineres.github.io/integracao2017/)
 
 ## Integrantes
-Dhiogo Neres - 201503338  
-Julien David - 201508736  
-Rafael Beffart - 201503359  
-Rodrigo Aguiar - 201503365  
-Rhenan Konrad - 201503363  
+- [Dhiogo Neres - 201503338](https://github.com/dhiineres)
+- [Julien David - 201508736](https://github.com/Josneyo/)
+- [Rafael Beffart - 201503359](https://github.com/rbpaludo)
+- [Rodrigo Aguiar - 201503365](https://github.com/RodrigoAguiar0)
+- [Rhenan Konrad - 201503363](https://github.com/Rhenanrk)
+
 
