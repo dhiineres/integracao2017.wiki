@@ -18,4 +18,7 @@
 ### Cronograma:  
 * O cronograma do projeto condiz com as atividades semanais propostas pelo [Plano da Disciplina](https://docs.google.com/document/d/14AdWF9sBbCWWimYUTnYmrzoMrAKUrWdrY7eK1tNx54Y/edit) e serão adaptados de acordo com o processo modelado no tópico acima descrito.
 
+***
+* Mais detalhes poderão ser encontrados no [Plano de Gerencia de Configuração](https://github.com/dhiineres/integracao2017/wiki/Gerencia-de-Configura%C3%A7%C3%A3o)
+
 
