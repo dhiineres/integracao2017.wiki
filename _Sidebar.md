@@ -4,10 +4,10 @@
 * [Dúvidas Plano](../Duvidas-Plano)
 ***
 #### Modelagem e Projeto
-* [Áreas de Conhecimento](../%C3%81reas-de-Conhecimento)
-* [Solução Preliminar](../Solu%C3%A7%C3%A3o-Preliminar)
-* [Definição dos Requisitos](../Defini%C3%A7%C3%A3o-dos-Requisitos)
+* [Áreas de Conhecimento](../Áreas-de-Conhecimento)
+* [Solução Preliminar](../Solução-Preliminar)
+* [Definição dos Requisitos](../Definição-dos-Requisitos)
 * [Plano de Desenvolvimento](../Plano-de-Desenvolvimento)
 ***
 #### Apoio
-* [Gerencia de Configuração](../Gerencia-de-Configura%C3%A7%C3%A3o)
+* [Gerencia de Configuração](../Gerencia-de-Configuração)
