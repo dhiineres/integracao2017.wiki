@@ -1,4 +1,3 @@
-## Plano de Desenvolvimento do Projeto   
 ### Papeis e Responsabilidades: 
 **Rhenan** - Gerencia de Configuração  
 **Dhiogo** - Teste  
