@@ -8,6 +8,7 @@
 * [Solução Preliminar](../wiki/Solução-Preliminar)
 * [Definição dos Requisitos](../wiki/Definição-dos-Requisitos)
 * [Plano de Desenvolvimento](../wiki/Plano-de-Desenvolvimento)
+* [Avaliação interna](../wiki/avaliacao20170926)
 ***
 #### Apoio
 * [Gerencia de Configuração](../wiki/Gerencia-de-Configuração)
