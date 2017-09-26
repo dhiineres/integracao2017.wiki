@@ -37,10 +37,12 @@ Apresentação, Contexto, Objetivos
 #### Egresso
 ![](https://image.ibb.co/cpRGOk/Egresso.png)
 Expectativas, Princípios
+> Carousel tem área de conhecimento específica do egresso, contendo uma simples descriçao. Abaixo as perspectivas sao descritas.
 > PPC Pages 15-22
 #### Disciplinas
 ![](https://image.ibb.co/n7yfik/Disciplinas.png)
 Estrutura curricular, Disciplinas ordenadas por período e baseado na ementa
+> Textao == Estrategia da definição das disciplinas
 > PPC 36-118
 #### Rodapé
 Requisitos legais e normativos
