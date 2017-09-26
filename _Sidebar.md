@@ -11,3 +11,6 @@
 ***
 #### Apoio
 * [Gerencia de Configuração](../wiki/Gerencia-de-Configuração)
+***
+#### Atividades Supervisionadas
+* [Áreas de Conhecimento do Swebok](..wiki/Áreas-de-Conhecimento-do-Swebok)
