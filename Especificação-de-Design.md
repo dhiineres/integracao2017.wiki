@@ -1,15 +1,17 @@
 Documento de especificação estética(?) da presença web
 
-**Fontes**
+**Fontes Tópicos**
 
 |Estrutura|Fonte|Tamanho|Cor|
 |:--------|:----|:------|:--|
-|Título de Tópico|[]()|px|#|
-|Parágrafo|[Raleway](https://fonts.google.com/specimen/Raleway)|20px|#000000|
-||[]()|px|#|
+|Título de Tópico|[Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed), bold italic|30px|##00184C|
+|Parágrafo|[Raleway](https://fonts.google.com/specimen/Raleway), regular|20px|#000000|
+|Background|--|--|Imagem|
 
-*Sujeito a alterações no decorrer do projeto
+**Menus**
 
-
-<i class="fa fa-github-square" aria-hidden="false"></i>
+|Estrutura|Fonte|Tamanho|Largura|Altura|Cor|
+|:--------|:----|:------|:------|:-----|:--|
+|Nomes    |[Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed), bold|25px|--|--|#FFF|
+|Conteineres|--|--|
 
