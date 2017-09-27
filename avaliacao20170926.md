@@ -2,7 +2,7 @@ A avaliação consiste do que foi realizado até o momento, tanto em relação a
 
 | O que deve ser feito                         | Conformidade           | Localização                          |
 |----------------------------------------------|------------------------|--------------------------------------|
-| Definição das KA do SWEBOK                   | <ul><li>[x] </li></ul> | [Link](../wiki/Áreas-de-Conhecimento)|
+| Definição das KA do SWEBOK                   | <ul><li>[x] </li></ul> | [Link](../wiki/Áreas-de-Conhecimento-do-Swebok)|
 | Definição da proposta de solução             | <ul><li>[x] </li></ul> | [Link](../wiki/Solução-Preliminar)   |
 | Estrutura de dados pra estrutura de busca    | <ul><li>[ ] </li></ul> | [Link](#)   |
 | Elaborar prova de conceito                   | <ul><li>[x] </li></ul> | [Link](../wiki/Solução-Preliminar)   |
