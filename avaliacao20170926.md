@@ -1,5 +1,7 @@
 A avaliação consiste do que foi realizado até o momento, tanto em relação as necessidades expressadas no portal quanto no que cada um saiba o que deve ser realizado.
 
+## Avaliação de acordo com as tarefas
+
 | O que deve ser feito                         | Conformidade           | Localização                          |
 |:---------------------------------------------|:----------------------:|--------------------------------------|
 | Definição das KA do SWEBOK                   | <ul><li>[x] </li></ul> | [Link](../wiki/Áreas-de-Conhecimento-do-Swebok)|
@@ -12,6 +14,8 @@ A avaliação consiste do que foi realizado até o momento, tanto em relação a
 | Definir plano de desenvolvimento do Portal   | <ul><li>[ ] </li></ul> | [Link](#)   |
 | Documento de progressão do desenvolvimento   | <ul><li>[ ] </li></ul> | [Link](#)   |
 
+## Avaliação de acordo com o portal
+
 | O que deve ser feito                                | Conformidade           | Requisito   |
 |:----------------------------------------------------|:----------------------:|:-----------:|
 | A aplicação deve permitir o download do PPC         | <ul><li>[ ] </li></ul> | Req. 6      |
@@ -20,5 +24,5 @@ A avaliação consiste do que foi realizado até o momento, tanto em relação a
 | A aplicação permite a localização por palavra chave | <ul><li>[ ] </li></ul> | Req. 12     |
 | O SWEBoK é empregado para classificar o conteúdo    | <ul><li>[ ] </li></ul> | Req. 13     |
 | A aplicação é responsiva e suporte todos navegadores| <ul><li>[ ] </li></ul> | Req. 17 e 18|
-| Está em conformidade com a exigência nacional de acessibilidade | <ul><li>[ ] </li></ul> | Req. 13     |
-| A aplicação está empacotada em um **bez.zip** | <ul><li>[ ] </li></ul> | Req. 13     |
+| Está em conformidade com a exigência nacional de acessibilidade | <ul><li>[ ] </li></ul> | Req. 21     |
+| A aplicação está empacotada em um **bez.zip** | <ul><li>[ ] </li></ul> | Req. 19     |
