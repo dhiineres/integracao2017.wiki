@@ -1,3 +1,4 @@
+# Por Disciplinas
 ## Disciplinas de Formação Básica (obrigatórias)
 #### Computação e Sociedade
 * Gestão de Engenharia de Software
@@ -175,3 +176,129 @@ Não se aplica
 * Construção de Software
 * Processo de Engenharia de Software
 * Fundamentos de Engenharia
+***
+# Por Habilidades
+## Da perspectiva de relações pessoais, o egresso deve ser capaz de:
+#### Participar de forma harmoniosa, profissional e ética durante a elaboração de produtos de software atribuídos a equipes.
+* Prática do profissional de engenharia de software
+#### Liderar ação contínua de formação de sua própria reputação na área.
+* Prática do profissional de engenharia de software
+#### Participar da comunicação de ideias com clareza, seja na forma verbal ou escrita.
+*Prática do profissional de engenharia de software
+* Fundamentos de Engenharia
+
+## Da perspectiva técnica, o egresso deve ser capaz de:
+#### Participar de atividades para eliciar, analisar, especificar, validar e gerenciar requisitos de software.
+* Requisitos de Software
+* Teste de Software
+#### Participar da definição da solução de software que atende requisitos, ou seja, da definição da arquitetura e do projeto detalhado desse software. 
+* Design de Software
+* Construção de Software
+#### Participar da elaboração de modelos de análise e de projeto (design) de software.
+* Design de Software
+#### Participar da aplicação de técnicas de projeto ao desenvolver softwares concorrentes, distribuídos, orientados a objetos, orientados a eventos e que implementam a persistência de dados.
+* Construção de Software
+* Qualidade de Software
+#### Participar da avaliação de design de software considerando, dentre outros quesitos: abstração, coesão, acoplamento e encapsulamento.
+* Design de Software
+#### Participar da aplicação de técnicas de tratamento de exceção e tolerância a falhas.
+* Design de Software
+* Construção de Software
+* Qualidade de Software
+#### Auxiliar a escolha de processo e de metodologia de design de software.
+* Processo de Engenharia de Software
+* Modelos e Métodos de Engenharia de Software
+#### Auxiliar a revisão de design de software
+* Design de Software
+#### Participar do emprego de estilos, visões, modelos e padrões de arquitetura de software.
+* Design de Software
+* Construção de Software
+* Modelos e Métodos de Engenharia de Software
+#### Participar do projeto de componentes e módulos de software usando modelos, padrões de projeto e notações.
+* Design de Software
+#### Auxiliar a execução de análise estática.
+* Teste de Software
+#### Auxiliar a escolha de processos e modelos apropriados para a construção de software.
+* Processo de Engenharia de Software
+* Modelos e Métodos de Engenharia de Software
+#### Auxiliar a escolha de linguagens e ferramentas apropriadas para a construção de software.
+* Construção de Software
+* Fundamentos de Engenharia
+#### Auxiliar a escolha de frameworks, plataformas e ambientes de construção de construção de software.
+* Construção de Software
+#### Participar da construção de software seguindo padrões de gerência de configuração e controle de versão.
+* Construção de Software
+* Gerência de Configuração de Software
+#### Participar da coleta e do monitoramento de medidas de qualidade de código.
+* Qualidade de Software
+#### Participar da criação de design detalhado que minimiza a complexidade e melhora a qualidade.
+* Design de Software
+#### Participar da criação de código que implementa projetos detalhados.
+* Construção de Software
+#### Indicar o uso de padrões de projeto.
+* Modelos e Métodos de Engenharia de Software
+#### Participar da refatoração (refactoring) de código.
+* Construção de Software
+* Teste de Software
+* Manutenção de Software
+#### Participar da construção de software que segue padrões de código.
+
+#### Participar da construção de software que faz uso de técnicas de codificação defensiva.
+* Construção de Software
+#### Participar da geração de código a partir de modelos de projeto.
+* Construção de Software
+#### Participar do uso apropriado de ferramentas e técnicas de depuração.
+* Construção de Software
+#### Participar da criação de testes de unidade.
+* Teste de Software
+#### Participar da construção de software que satisfaz objetivos de cobertura de testes.
+* Construção de Software
+* Teste de Software
+#### Participar da construção de software que segue estratégias e processos de integração e implantação.
+* Construção de Software
+#### Participar da construção e realização de testes de integração.
+* Construção de Software
+* Teste de Software
+#### Participar da construção de software em equipe ao colaborar com outros membros da equipe.
+* Construção de Software
+#### Participar de revisões e inspeções.
+* Teste de Software
+* Manutenção de Software
+#### Participar da elaboração e implementação de planos de testes.
+* Teste de Software
+#### Participar da definição de um ambiente de teste e da correspondente implementação.
+* Teste de Software
+#### Participar da identificação, design e implementação de testes.
+* Teste de Software
+#### Participar da elaboração de relatórios de testes.
+* Teste de Software
+#### Auxiliar a elaboração e execução de plano de transição de software.
+* Fundamentos de Engenharia
+#### Auxiliar a elaboração e execução de planos de manutenção de software.
+* Manutenção de Software
+#### Auxiliar a execução de atividades de processos de software.
+* Prática do profissional de engenharia de software
+* Fundamentos de Engenharia
+#### Auxiliar a definição e personalização de processos de software.
+* Processo de Engenharia de Software
+#### Auxiliar a implementação e execução de processos de software.
+* Processo de Engenharia de Software
+#### Auxiliar a coleta de dados para avaliação de processos de software.
+* Processo de Engenharia de Software
+#### Auxiliar a definição e o desenvolvimento de software que satisfaz objetivos e atributos de qualidade.
+* Qualidade de Software
+#### Auxiliar a identificação de medidas de qualidade apropriadas.
+* Qualidade de Software
+#### Auxiliar a elaboração de planos e revisões de qualidade.
+* Qualidade de Software
+#### Participar da construção de software que segue princípios recomendados para segurança de código.
+* Construção de Software
+* Fundamentos Computacionais
+#### Participar da construção de software que segue um plano de gerência de configuração de software.
+* Construção de Software
+* Gerência de Configuração de Software
+#### Participar da documentação de software.
+* Gestão de Engenharia de Software
+* Processo de Engenharia de Software
+* Fundamentos de Engenharia
+
