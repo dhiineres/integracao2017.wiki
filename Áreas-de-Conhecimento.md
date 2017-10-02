@@ -77,7 +77,7 @@ De forma superficial:
 * Design de Software
 
 ## Disciplinas Optativas
-Sistemas Operacionais
+#### Sistemas Operacionais
 * Fundamentos Computacionais
 
 #### Pesquisa Operacional
