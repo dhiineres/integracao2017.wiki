@@ -242,7 +242,7 @@ Não se aplica
 * Teste de Software
 * Manutenção de Software
 #### Participar da construção de software que segue padrões de código.
-
+* Construção de Software
 #### Participar da construção de software que faz uso de técnicas de codificação defensiva.
 * Construção de Software
 #### Participar da geração de código a partir de modelos de projeto.
