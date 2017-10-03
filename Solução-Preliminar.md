@@ -49,7 +49,7 @@ As seções do PPC que serão apresentadas na página de egressos serão Expecta
 ![](https://image.ibb.co/n7yfik/Disciplinas.png)
 Esta página, que será talvez a página mais visualizada pelos visitantes do portal, haverá as seções de disciplinas do curso, contendo ementas, bibliografia e outras informações (obrigatoriedade, carga horária, pŕe-requisitos, etc) sobre as disciplinas.
 
-> No topo da página é descrita a estratégia usada pela equipe desenvolvedora do PPC para definir as disciplinas que estão previstas no curso. Abaixo há um carrossel, as seções do qual correspondem às seções do SWEBOK, além da disciplina de prática em engenharia de software e disciplinas externas (interdisciplinaridade, núcleo livre, estágio não obrigatório, etc). Selecionada uma área do carrossel, que contém uma breve descrição, abaixo serão listadas as disciplinas com suas informações básicas, que ao serem clicadas revelarão a ementa e bibliografia utilizada. Abaixo dessas informações está descrita a situação das atividades supervisionadas.  
+> No topo da página é descrita a estratégia usada pela equipe desenvolvedora do PPC para definir as disciplinas que estão previstas no curso. Abaixo disso há um carrossel, contendo ,em cada página, os semestres (9 ao todo) do curso de Engenharia de Software. Selecionando um semestre no carrossel, serão listadas abaixo as disciplinas com suas informações básicas (carga horária e se possui pré-requisitos), que ao serem clicadas, revelarão a ementa, as áreas do Swebok que são contempladas pela disciplina, as disciplinas pre-requisito (se houver) e a bibliografia utilizada.
 > PPC Pages 36-118
 
 
