@@ -12,6 +12,7 @@
 ***
 #### Apoio
 * [Gerencia de Configuração](../wiki/Gerencia-de-Configuração)
+* [Especificação de Design](../wiki/Especificação-de-Design)
 ***
 #### Atividades Supervisionadas
 * [Áreas de Conhecimento do Swebok](../wiki/Áreas-de-Conhecimento-do-Swebok)
