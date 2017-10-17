@@ -1,6 +1,6 @@
 # Proposta de Solução  
 ## Estratégia  
-  A ideia é dividir o conteúdo do PPC em subseções, para facilitar a visualização do conteúdo, tanto pelos estudantes do curso quanto por pessoas que queiram conhecer o curso mais profundamente. As formas de divisões às quais chegamos são as seguintes:
+  A ideia é dividir o conteúdo do [PPC](https://docs.google.com/document/d/1wsssiLHXIm_zg7ZkuBi0na8CUVgO0LtDQaBwOOTSg6s/edit?usp=sharing) em subseções, para facilitar a visualização do conteúdo, tanto pelos estudantes do curso quanto por pessoas que queiram conhecer o curso mais profundamente. As formas de divisões às quais chegamos são as seguintes:
 * Por semestre;
 * Por área geral de conhecimento. -> Ementa
 * O semestre será apresentado através da animação do chimpanzé com um resumo e características. Carousel e um menu de bolinhas em baixo.
