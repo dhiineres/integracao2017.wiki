@@ -184,7 +184,7 @@ Não se aplica
 #### Liderar ação contínua de formação de sua própria reputação na área.
 * Prática do profissional de engenharia de software
 #### Participar da comunicação de ideias com clareza, seja na forma verbal ou escrita.
-*Prática do profissional de engenharia de software
+* Prática do profissional de engenharia de software
 * Fundamentos de Engenharia
 
 ## Da perspectiva técnica, o egresso deve ser capaz de:
