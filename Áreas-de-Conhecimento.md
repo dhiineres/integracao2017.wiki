@@ -59,7 +59,7 @@ De forma superficial:
 * Construção de Software
 * Processo de Engenharia de Software
 * Modelos e Métodos de Engenharia de Software
-*  Fundamentos de Engenharia
+* Fundamentos de Engenharia
 
 #### Análise e Projeto de Algoritmo
 * Design de Software
@@ -117,7 +117,7 @@ Não se aplica
 
 #### Engenharia de Sistemas
 * Design de Software
-*Fundamentos Computacionais
+* Fundamentos Computacionais
 * Fundamentos de Engenharia
 
 #### Design de Software
