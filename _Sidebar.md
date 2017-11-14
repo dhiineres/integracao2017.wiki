@@ -4,7 +4,7 @@
 * [Dúvidas Plano](../wiki/Duvidas-Plano)
 ***
 #### Modelagem e Projeto
-* [Áreas de Conhecimento](../wiki/Áreas-de-Conhecimento)
+* [Áreas de Conhecimento](../wiki/Áreas-de-Conhecimento---Tags)
 * [Solução Preliminar](../wiki/Solução-Preliminar)
 * [Definição dos Requisitos](../wiki/Definição-dos-Requisitos)
 * [Plano de Desenvolvimento](../wiki/Plano-de-Desenvolvimento)
